@@ -40,3 +40,5 @@ CMakeUserPresets.json
 /CMakeSettings.json
 /NestedMsg.proto
 /test_vector.proto
+
+compile_commands.json
